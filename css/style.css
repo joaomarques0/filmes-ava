@@ -295,6 +295,11 @@ footer {
     grid-area: 1 / 1;
   }
 
+  .destaque img {
+    max-height: 60vh;
+    object-fit: cover;
+  }
+
   .destaque-texto {
     align-self: end;
     padding: var(--espaco-grande);
