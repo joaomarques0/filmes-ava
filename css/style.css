@@ -52,6 +52,17 @@ input:focus {
 
 
 /* 3. CABEÇALHO E MENU */
+.saltar {
+  position: absolute;
+  left: -999px;
+}
+
+.saltar:focus {
+  left: var(--espaco);
+  background-color: var(--cor-destaque);
+  padding: 0.5rem;
+}
+
 header {
   background-color: var(--cor-fundo-2);
   padding: var(--espaco);
